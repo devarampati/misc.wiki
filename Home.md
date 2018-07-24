@@ -12,3 +12,8 @@
 * sudo mount -o defaults /dev/sd<c1> /mnt/<disk2> 
 * echo "LABEL=<diskname> /mnt/<disk2> ext4 defaults 0 2" >> sudo /etc/fstab
 * reboot
+### C++11
+* sizeof string  - 32
+* sizeof Vector - 24
+* no change in sizeof for Friend class
+* sizeof parent gets added to the child for inheritance 
