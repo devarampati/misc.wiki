@@ -15,5 +15,5 @@
 ### C++11
 * sizeof string  - 32
 * sizeof Vector - 24
-* no change in sizeof for Friend class
+* no change in sizeof due to addition of friend class
 * sizeof parent gets added to the child for inheritance 
