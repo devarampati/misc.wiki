@@ -1,4 +1,4 @@
-* Needs **CMakelists.txt ** at the root directory with line **cmake_minimum_required(VERSION x.x.x)**
+* Needs **CMakelists.txt** at the root directory with line **cmake_minimum_required(VERSION x.x.x)**
 * **project(MyProject)** --> to give the project name
 * **set (MY_VAR "hello")** --> _set()_ to create string variable
 * **${MY_VAR}** --> to retrieve the set variable
