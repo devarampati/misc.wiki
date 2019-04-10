@@ -17,3 +17,22 @@
 * sizeof Vector - 24
 * no change in sizeof due to addition of class or friend class
 * sizeof parent gets added to the child for inheritance 
+
+### PBS commands
+* lshosts
+
+* bhosts
+
+* bsub
+
+* lsid
+
+* bjobs
+
+* bqueues
+
+* bsub
+
+* bkill
+
+* bpeek
